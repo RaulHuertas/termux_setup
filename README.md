@@ -5,10 +5,17 @@ My script to restore my termux setup
 First execute this manually to allow remote access
 ```
 pkg update;pkg upgrade;pkg install openssh; pkg install net-tools
+pkg install zsh
+
 ifconfig
 ```
 # Copy & paste
 Now you can copy and paste this from a ssh terminal, section by section
+```
+#ZSH
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+source ./zshrc
+```
 ```
 #termux tools
 pkg i termux-services -y
