@@ -37,13 +37,19 @@ applynf
 
 
 ```
+#neovim 
+pkg install neovim
+mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/termux_setup/archive/refs/heads/main.tar.gz | tar -xz -C ~/.config/nvim --strip-components=2 termux_setup-main/nvim
 
+#Starship
+pkg install termux
 #Rust
+pkg install rust -y
 #Node
 pkg install nodejs -y
 #Node-Red
 pkg install coreutils nano -y
 npm install -g  node-red
 #OpenCode
-
+pkg install opencode
 ```
