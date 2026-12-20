@@ -31,7 +31,8 @@ source ./zshrc
 #nerd-fonts
 pkg install curl ncurses-utils zip -y
 curl -fsSL https://raw.githubusercontent.com/arnavgr/termux-nf/main/install.sh | bash
-getnf
+getnf ##install 43 and then 93  
+applynf
 ```
 
 
@@ -39,7 +40,10 @@ getnf
 
 #Rust
 #Node
+pkg install nodejs -y
 #Node-Red
+pkg install coreutils nano -y
+npm install -g  node-red
 #OpenCode
 
 ```
