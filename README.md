@@ -16,8 +16,12 @@ sshd
 # Copy & paste
 Now you can copy and paste this from a ssh terminal, section by section
 ```
+#web tools
+pkg install curl git wget bin-utils -y
+```
+```
 #ZSH
-pkg install zsh
+pkg install zsh -y
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 source ./zshrc
 ```
@@ -27,8 +31,7 @@ pkg i termux-services -y
 ```
 
 ```
-#web tools
-pkg install curl git -y
+
 #Rust
 #Node
 #Node-Red
