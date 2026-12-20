@@ -40,7 +40,6 @@ applynf
 #neovim 
 pkg install neovim
 mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/termux_setup/archive/refs/heads/main.tar.gz | tar -xz -C ~/.config/nvim --strip-components=2 termux_setup-main/nvim
-
 #Starship
 pkg install starship
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
