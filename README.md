@@ -54,4 +54,8 @@ pkg install coreutils nano -y
 npm install -g  node-red
 #OpenCode
 pkg install opencode
+#Yazi
+pkg install yazi file ffmpeg 7zip jq poppler fd ripgrep fzf zoxide imagemagick
+#other tools
+pkg install fzf ripgrep tmux vifm zoxide
 ```
