@@ -17,7 +17,7 @@ sshd
 Now you can copy and paste this from a ssh terminal, section by section
 ```
 #web tools
-pkg install curl git wget bin-utils -y
+pkg install curl git wget  -y
 ```
 ```
 #ZSH
