@@ -5,9 +5,11 @@ My script to restore my termux setup
 First execute this manually to allow remote access
 ```
 pkg update;pkg upgrade;pkg install openssh; pkg install net-tools
+pkg i termux-services -y
 ifconfig
 passwd
 termux-wake-unlock
+
 exit
 ```
 ```
@@ -26,9 +28,12 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 source ./zshrc
 ```
 ```
-#termux tools
-pkg i termux-services -y
+#nerd-fonts
+pkg install curl ncurses-utils zip -y
+curl -fsSL https://raw.githubusercontent.com/arnavgr/termux-nf/main/install.sh | bash
+getnf
 ```
+
 
 ```
 
