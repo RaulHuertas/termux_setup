@@ -7,6 +7,11 @@ First execute this manually to allow remote access
 pkg update;pkg upgrade;pkg install openssh; pkg install net-tools
 ifconfig
 passwd
+termux-wake-unlock
+exit
+```
+```
+sshd
 ```
 # Copy & paste
 Now you can copy and paste this from a ssh terminal, section by section
