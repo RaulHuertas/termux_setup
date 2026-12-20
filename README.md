@@ -45,7 +45,6 @@ mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/termux_setup
 pkg install starship
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 echo 'eval "$(starship init zsh)"' >> ~/.zshrc
-
 starship preset pastel-powerline -o ~/.config/starship.toml
 #Rust
 pkg install rust -y
