@@ -30,13 +30,21 @@ pkg install starship
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 echo 'eval "$(starship init zsh)"' >> ~/.zshrc
 chsh -s zsh
-
+git clone --depth 1 https://github.com/zsh-users/zsh-autosuggestions   ~/.zsh-autosuggestions
+git clone --depth 1 https://github.com/zsh-users/zsh-syntax-highlighting  ~/.zsh-syntax-highlighting
 ```
 Add this to .zshrc
 ``` 
 function take(){
   mkdir -p "$@" && cd "${@:$#}"
 }
+# Autocompletion
+autoload -Uz compinit
+compinit
+# Autosuggestions
+source ~/.zsh-autosuggestions/zsh-autosuggestions.zsh
+# Syntax highlighting (must be last)
+source ~/.zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 ```
 
 
