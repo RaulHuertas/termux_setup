@@ -77,6 +77,11 @@ pkg install yazi file ffmpeg 7zip jq poppler fd ripgrep fzf zoxide imagemagick
 pkg install fzf ripgrep tmux vifm zoxide rsync rclone strace exiftool yt-dlp
 echo 'eval "$(zoxide init zsh)"' >> ~/.zshrc
 ```
+
+```Termux tools
+pkg install android-tools
+
+```
 ## OPTIONALS
 ### WIFIT3
 ```
