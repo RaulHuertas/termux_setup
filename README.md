@@ -29,8 +29,8 @@ pkg install starship
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 echo 'eval "$(starship init zsh)"' >> ~/.zshrc
 ```
-
-``` Add this to .zshrc
+Add this to .zshrc
+``` 
 function take(){
   mkdir -p "$@" && cd "${@:$#}"
 }
