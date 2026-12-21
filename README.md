@@ -55,6 +55,6 @@ pkg install opencode
 #Yazi
 pkg install yazi file ffmpeg 7zip jq poppler fd ripgrep fzf zoxide imagemagick
 #other tools
-pkg install fzf ripgrep tmux vifm zoxide rsync rclone strace exiftool
+pkg install fzf ripgrep tmux vifm zoxide rsync rclone strace exiftool yt-dlp
 echo 'eval "$(zoxide init zsh)"' >> ~/.zshrc
 ```
