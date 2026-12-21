@@ -23,11 +23,14 @@ pkg install curl git wget  -y
 ```
 ```
 #ZSH
-pkg install zsh -y
+pkg install zsh zsh-completions -y
 #Starship
 pkg install starship
+
 echo 'eval "$(starship init bash)"' >> ~/.bashrc
 echo 'eval "$(starship init zsh)"' >> ~/.zshrc
+chsh -s zsh
+
 ```
 Add this to .zshrc
 ``` 
