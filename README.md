@@ -1,7 +1,7 @@
 # termux_setup
 My script to restore my termux setup
 
-# Manual Steps
+## Manual Steps
 First execute this manually to allow remote access
 ```
 pkg update;pkg upgrade;pkg install openssh; pkg install net-tools
@@ -15,7 +15,7 @@ exit
 ```
 sshd
 ```
-# Copy & paste
+## Copy & paste
 Now you can copy and paste this from a ssh terminal, section by section
 ```
 #web tools
@@ -77,3 +77,12 @@ pkg install yazi file ffmpeg 7zip jq poppler fd ripgrep fzf zoxide imagemagick
 pkg install fzf ripgrep tmux vifm zoxide rsync rclone strace exiftool yt-dlp
 echo 'eval "$(zoxide init zsh)"' >> ~/.zshrc
 ```
+## OPTIONALS
+### WIFIT3
+```
+#WIFIT3
+pkg install python libusb termux-api
+pip install wifit3-0.8.2-py3-none-any.whl   # downloaded from the fork's Releases
+
+```
+
