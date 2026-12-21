@@ -24,8 +24,10 @@ pkg install curl git wget  -y
 ```
 #ZSH
 pkg install zsh -y
-sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
-source ./zshrc
+#Starship
+pkg install starship
+echo 'eval "$(starship init bash)"' >> ~/.bashrc
+echo 'eval "$(starship init zsh)"' >> ~/.zshrc
 ```
 ```
 #nerd-fonts
@@ -40,10 +42,6 @@ applynf
 #neovim 
 pkg install neovim
 mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/termux_setup/archive/refs/heads/main.tar.gz | tar -xz -C ~/.config/nvim --strip-components=2 termux_setup-main/nvim
-#Starship
-pkg install starship
-echo 'eval "$(starship init bash)"' >> ~/.bashrc
-echo 'eval "$(starship init zsh)"' >> ~/.zshrc
 starship preset pastel-powerline -o ~/.config/starship.toml
 #Rust
 pkg install rust -y
