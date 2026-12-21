@@ -81,8 +81,8 @@ echo 'eval "$(zoxide init zsh)"' >> ~/.zshrc
 ### WIFIT3
 ```
 #WIFIT3
+wget https://github.com/OliverRhyme/wifit3-termux/releases/download/v0.8.2%2Btermux.1/wifit3-0.8.2+termux.1-py3-none-any.whl
 pkg install python libusb termux-api
-pip install wifit3-0.8.2-py3-none-any.whl   # downloaded from the fork's Releases
-
+pip install wifit3-0.8.2+termux.1-py3-none-any.whl   # downloaded from the fork's Releases
 ```
 
