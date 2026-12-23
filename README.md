@@ -60,7 +60,7 @@ applynf
 ```
 #neovim 
 pkg install neovim
-mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/termux_setup/archive/refs/heads/main.tar.gz | tar -xz -C ~/.config/nvim --strip-components=2 termux_setup-main/nvim
+mkdir -p ~/.config/nvim && wget -qO- https://github.com/RaulHuertas/mydotfiles/archive/refs/heads/main.tar.gz | tar -xz -C ~/.config/nvim --strip-components=2 mydotfiles-main/nvim
 starship preset pastel-powerline -o ~/.config/starship.toml
 #Rust
 pkg install rust -y
